@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshii — Software Engineer &amp; AWS Cloud Enthusiast</title>
+<meta name="description" content="Harshii — Software Engineer, AWS Cloud Enthusiast and AI Developer. Explore projects, skills, certifications and experience.">
+<meta name="keywords" content="Harshii, Software Engineer, AWS, Cloud, AI Developer, Portfolio, Java, Python, JavaScript">
+<meta name="author" content="Harshii">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://harshii.dev/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Harshii — Software Engineer &amp; AWS Cloud Enthusiast">
+<meta property="og:description" content="Software Engineer, AWS Cloud Enthusiast and AI Developer. Explore projects, skills, certifications and experience.">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+<meta property="og:url" content="https://harshii.dev/">
+<meta property="og:site_name" content="Harshii — Portfolio">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Harshii — Software Engineer &amp; AWS Cloud Enthusiast">
+<meta name="twitter:description" content="Software Engineer, AWS Cloud Enthusiast and AI Developer.">
+<meta name="twitter:image" content="assets/images/og-cover.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="index.css">
+<script src="script.js" defer></script>
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Harshii",
+  "jobTitle": "Software Engineer",
+  "description": "Software Engineer, AWS Cloud Enthusiast and AI Developer.",
+  "url": "https://harshii.dev/",
+  "sameAs": [
+    "https://github.com/harshii",
+    "https://www.linkedin.com/in/harshii",
+    "https://leetcode.com/harshii"
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- ============ NOISE + GRAIN OVERLAY ============ -->
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <svg class="loader-logo" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M32 4 L58 18 V46 L32 60 L6 46 V18 Z" stroke="#00C896" stroke-width="1.5"/>
+      <path class="loader-logo-inner" d="M32 16 L46 24 V40 L32 48 L18 40 V24 Z" stroke="#00C896" stroke-width="1.5"/>
+      <text x="32" y="37" text-anchor="middle" font-family="Space Grotesk" font-size="16" fill="#00C896" font-weight="600">H</text>
+    </svg>
+    <div class="loader-bar-track">
+      <div class="loader-bar-fill" id="loaderFill"></div>
+    </div>
+    <span class="loader-percent" id="loaderPercent">0%</span>
+  </div>
+</div>
+
+<!-- ============ SKIP LINK ============ -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" aria-label="Harshii — home">
+      <span class="nav-logo-mark">H</span><span class="nav-logo-text">arshii</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" class="nav-link active" data-nav>Home</a>
+      <a href="#about" class="nav-link" data-nav>About</a>
+      <a href="#skills" class="nav-link" data-nav>Skills</a>
+      <a href="#projects" class="nav-link" data-nav>Projects</a>
+      <a href="#experience" class="nav-link" data-nav>Experience</a>
+      <a href="#certificates" class="nav-link" data-nav>Certificates</a>
+      <a href="#github" class="nav-link" data-nav>GitHub</a>
+      <a href="#leetcode" class="nav-link" data-nav>LeetCode</a>
+      <a href="#contact" class="nav-link" data-nav>Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="assets/resume.pdf" class="btn btn-ghost btn-sm" download>Resume</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="aurora" aria-hidden="true">
+      <div class="aurora-blob aurora-blob-1"></div>
+      <div class="aurora-blob aurora-blob-2"></div>
+      <div class="aurora-blob aurora-blob-3"></div>
+    </div>
+    <canvas class="particles-canvas" id="particlesCanvas" aria-hidden="true"></canvas>
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <p class="hero-eyebrow reveal-up">
+        <span class="hero-dot"></span> Available for new opportunities
+      </p>
+      <h1 class="hero-title">
+        <span class="reveal-up" style="--d:0.05s">Hi, I'm</span>
+        <span class="hero-name reveal-up" style="--d:0.15s">Harshii</span>
+      </h1>
+      <div class="hero-role reveal-up" style="--d:0.25s">
+        <span class="hero-role-prefix">I build things as a</span>
+        <span class="typing-wrap"><span class="typing" id="typingText"></span><span class="typing-cursor">|</span></span>
+      </div>
+      <p class="hero-desc reveal-up" style="--d:0.35s">
+        I design and ship reliable software and cloud systems — from clean interfaces to
+        scalable AWS infrastructure — with a problem-solver's eye for detail.
+      </p>
+      <div class="hero-actions reveal-up" style="--d:0.45s">
+        <a href="#projects" class="btn btn-primary magnetic">
+          <span>View Projects</span>
+        </a>
+        <a href="assets/resume.pdf" class="btn btn-outline magnetic" download>
+          <span>Download Resume</span>
+        </a>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-label">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">About</p>
+      <h2 class="section-title reveal-up">A little about how I work</h2>
+
+      <div class="about-grid">
+        <div class="about-visual reveal-up">
+          <div class="about-photo glass-card">
+            <div class="about-photo-placeholder">
+              <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#00C896" stroke-width="1.2">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21c1.5-4.5 5-7 8-7s6.5 2.5 8 7"/>
+              </svg>
+            </div>
+            <div class="about-photo-glow"></div>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="about-text reveal-up">
+            I'm a software engineer who enjoys the full stack of a problem — from a well-typed API
+            to a pixel-accurate interface, to the cloud infrastructure that keeps it all running.
+            My work sits at the intersection of clean engineering and thoughtful design, with a
+            growing focus on AWS and applied AI.
+          </p>
+          <p class="about-text reveal-up">
+            I care about systems that are simple to reason about, code that reads like a
+            explanation of itself, and products that feel considered down to the smallest
+            interaction.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-card glass-card reveal-up">
+              <span class="stat-num" data-count="14">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card glass-card reveal-up">
+              <span class="stat-num" data-count="6">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-card glass-card reveal-up">
+              <span class="stat-num" data-count="3">0</span>
+              <span class="stat-label">Years Learning</span>
+            </div>
+            <div class="stat-card glass-card reveal-up">
+              <span class="stat-num" data-count="450" data-suffix="+">0</span>
+              <span class="stat-label">DSA Problems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">Skills</p>
+      <h2 class="section-title reveal-up">Tools I reach for</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-group glass-card reveal-up">
+          <h3 class="skill-group-title">Programming</h3>
+          <div class="skill-item" data-level="85">
+            <div class="skill-item-head"><span>Java</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="82">
+            <div class="skill-item-head"><span>Python</span><span class="skill-pct">82%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="70">
+            <div class="skill-item-head"><span>C</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="80">
+            <div class="skill-item-head"><span>JavaScript</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up">
+          <h3 class="skill-group-title">Cloud — AWS</h3>
+          <div class="skill-item" data-level="80">
+            <div class="skill-item-head"><span>EC2</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="75">
+            <div class="skill-item-head"><span>IAM</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="72">
+            <div class="skill-item-head"><span>Lambda</span><span class="skill-pct">72%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="78">
+            <div class="skill-item-head"><span>S3</span><span class="skill-pct">78%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up">
+          <h3 class="skill-group-title">Frontend</h3>
+          <div class="skill-item" data-level="88">
+            <div class="skill-item-head"><span>HTML</span><span class="skill-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="85">
+            <div class="skill-item-head"><span>CSS</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="83">
+            <div class="skill-item-head"><span>Responsive Design</span><span class="skill-pct">83%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal-up">
+          <h3 class="skill-group-title">Backend &amp; Tools</h3>
+          <div class="skill-item" data-level="74">
+            <div class="skill-item-head"><span>Node.js</span><span class="skill-pct">74%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="76">
+            <div class="skill-item-head"><span>MySQL</span><span class="skill-pct">76%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="80">
+            <div class="skill-item-head"><span>Git</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+          <div class="skill-item" data-level="68">
+            <div class="skill-item-head"><span>Linux</span><span class="skill-pct">68%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">Experience</p>
+      <h2 class="section-title reveal-up">Where I've spent my time</h2>
+
+      <div class="timeline">
+        <div class="timeline-line" aria-hidden="true"></div>
+
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">2025 — Present</span>
+            <h3 class="timeline-role">Software Engineering Intern</h3>
+            <p class="timeline-org">Cloud Systems Team</p>
+            <p class="timeline-desc">Building serverless workflows on AWS Lambda and S3, and
+              shipping frontend features for an internal analytics dashboard.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-role">Open Source Contributor</h3>
+            <p class="timeline-org">Independent</p>
+            <p class="timeline-desc">Contributed performance fixes and UI components to
+              developer-tooling projects; reviewed and merged community pull requests.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">2023 — 2024</span>
+            <h3 class="timeline-role">AWS Cloud Practitioner Track</h3>
+            <p class="timeline-org">Self-directed study</p>
+            <p class="timeline-desc">Built and deployed personal cloud projects covering EC2,
+              IAM, Lambda and S3 while earning foundational AWS certifications.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">2022 — 2023</span>
+            <h3 class="timeline-role">Started Competitive Programming</h3>
+            <p class="timeline-org">Self-directed study</p>
+            <p class="timeline-desc">Began solving structured DSA problems daily, building the
+              problem-solving habits that still anchor how I approach engineering.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">Projects</p>
+      <h2 class="section-title reveal-up">Selected work</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card glass-card reveal-up" data-tilt>
+          <div class="project-media">
+            <div class="project-media-glow"></div>
+            <svg viewBox="0 0 200 120" class="project-art" aria-hidden="true">
+              <rect x="0" y="0" width="200" height="120" fill="#0B0B0B"/>
+              <polyline points="10,90 40,70 70,80 100,40 130,55 160,20 190,35" fill="none" stroke="#00C896" stroke-width="2"/>
+              <circle cx="160" cy="20" r="3.5" fill="#00C896"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI Stock Scanner</h3>
+            <p class="project-desc">A screening tool that ranks equities using technical
+              indicators and a lightweight ML scoring model, surfaced through a live dashboard.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">AI/ML</span><span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-ghost btn-sm">GitHub</a>
+              <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal-up" data-tilt>
+          <div class="project-media">
+            <div class="project-media-glow"></div>
+            <svg viewBox="0 0 200 120" class="project-art" aria-hidden="true">
+              <rect x="0" y="0" width="200" height="120" fill="#0B0B0B"/>
+              <rect x="20" y="70" width="24" height="35" fill="#008A63"/>
+              <rect x="55" y="50" width="24" height="55" fill="#00C896"/>
+              <rect x="90" y="30" width="24" height="75" fill="#008A63"/>
+              <rect x="125" y="60" width="24" height="45" fill="#00C896"/>
+              <rect x="160" y="20" width="24" height="85" fill="#008A63"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AWS Portfolio</h3>
+            <p class="project-desc">A set of infrastructure-as-code templates deploying a
+              highly available static site on S3, CloudFront and Route 53 via CI/CD.</p>
+            <div class="project-tags">
+              <span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">CI/CD</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-ghost btn-sm">GitHub</a>
+              <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal-up" data-tilt>
+          <div class="project-media">
+            <div class="project-media-glow"></div>
+            <svg viewBox="0 0 200 120" class="project-art" aria-hidden="true">
+              <rect x="0" y="0" width="200" height="120" fill="#0B0B0B"/>
+              <circle cx="100" cy="60" r="8" fill="#00C896"/>
+              <circle cx="60" cy="35" r="6" fill="#008A63"/>
+              <circle cx="140" cy="35" r="6" fill="#008A63"/>
+              <circle cx="60" cy="90" r="6" fill="#008A63"/>
+              <circle cx="140" cy="90" r="6" fill="#008A63"/>
+              <line x1="100" y1="60" x2="60" y2="35" stroke="#00C896" stroke-width="1.5"/>
+              <line x1="100" y1="60" x2="140" y2="35" stroke="#00C896" stroke-width="1.5"/>
+              <line x1="100" y1="60" x2="60" y2="90" stroke="#00C896" stroke-width="1.5"/>
+              <line x1="100" y1="60" x2="140" y2="90" stroke="#00C896" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">DSA Visualizer</h3>
+            <p class="project-desc">An interactive playground that animates sorting, graph and
+              tree algorithms step-by-step to make classic CS concepts easier to build intuition for.</p>
+            <div class="project-tags">
+              <span class="tag">JavaScript</span><span class="tag">Canvas</span><span class="tag">Algorithms</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-ghost btn-sm">GitHub</a>
+              <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal-up" data-tilt>
+          <div class="project-media">
+            <div class="project-media-glow"></div>
+            <svg viewBox="0 0 200 120" class="project-art" aria-hidden="true">
+              <rect x="0" y="0" width="200" height="120" fill="#0B0B0B"/>
+              <rect x="15" y="15" width="80" height="40" rx="4" fill="none" stroke="#00C896" stroke-width="1.5"/>
+              <rect x="105" y="15" width="80" height="40" rx="4" fill="none" stroke="#008A63" stroke-width="1.5"/>
+              <rect x="15" y="65" width="170" height="40" rx="4" fill="none" stroke="#00C896" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Cloud Dashboard</h3>
+            <p class="project-desc">A real-time monitoring dashboard for EC2 and Lambda metrics,
+              built on serverless APIs with role-based access via IAM.</p>
+            <div class="project-tags">
+              <span class="tag">AWS</span><span class="tag">Node.js</span><span class="tag">Dashboard</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn btn-ghost btn-sm">GitHub</a>
+              <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATES ============ -->
+  <section class="section" id="certificates">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">Certificates</p>
+      <h2 class="section-title reveal-up">Credentials</h2>
+
+      <div class="cert-grid">
+        <button class="cert-card glass-card reveal-up" data-lightbox data-title="AWS Certified Cloud Practitioner" data-issuer="Amazon Web Services · 2024">
+          <svg viewBox="0 0 100 100" class="cert-art" aria-hidden="true">
+            <rect width="100" height="100" fill="#0B0B0B"/>
+            <circle cx="50" cy="42" r="22" fill="none" stroke="#00C896" stroke-width="2"/>
+            <path d="M38 42 L47 51 L64 32" fill="none" stroke="#00C896" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M38 62 L32 84 L50 74 L68 84 L62 62" fill="none" stroke="#008A63" stroke-width="1.5"/>
+          </svg>
+          <span class="cert-name">AWS Cloud Practitioner</span>
+        </button>
+        <button class="cert-card glass-card reveal-up" data-lightbox data-title="Java Programming Masterclass" data-issuer="Certified Institute · 2023">
+          <svg viewBox="0 0 100 100" class="cert-art" aria-hidden="true">
+            <rect width="100" height="100" fill="#0B0B0B"/>
+            <rect x="30" y="25" width="40" height="50" rx="3" fill="none" stroke="#00C896" stroke-width="2"/>
+            <line x1="38" y1="38" x2="62" y2="38" stroke="#008A63" stroke-width="2"/>
+            <line x1="38" y1="48" x2="62" y2="48" stroke="#008A63" stroke-width="2"/>
+            <line x1="38" y1="58" x2="52" y2="58" stroke="#008A63" stroke-width="2"/>
+          </svg>
+          <span class="cert-name">Java Programming Masterclass</span>
+        </button>
+        <button class="cert-card glass-card reveal-up" data-lightbox data-title="Python for Data Science &amp; AI" data-issuer="Coursera · 2023">
+          <svg viewBox="0 0 100 100" class="cert-art" aria-hidden="true">
+            <rect width="100" height="100" fill="#0B0B0B"/>
+            <circle cx="50" cy="50" r="24" fill="none" stroke="#00C896" stroke-width="2"/>
+            <path d="M50 26 v48 M26 50 h48" stroke="#008A63" stroke-width="1.2"/>
+          </svg>
+          <span class="cert-name">Python for Data Science &amp; AI</span>
+        </button>
+        <button class="cert-card glass-card reveal-up" data-lightbox data-title="Responsive Web Design" data-issuer="freeCodeCamp · 2022">
+          <svg viewBox="0 0 100 100" class="cert-art" aria-hidden="true">
+            <rect width="100" height="100" fill="#0B0B0B"/>
+            <rect x="22" y="30" width="56" height="36" rx="3" fill="none" stroke="#00C896" stroke-width="2"/>
+            <rect x="40" y="70" width="20" height="6" rx="2" fill="#008A63"/>
+          </svg>
+          <span class="cert-name">Responsive Web Design</span>
+        </button>
+        <button class="cert-card glass-card reveal-up" data-lightbox data-title="SQL &amp; Relational Databases" data-issuer="IBM · 2022">
+          <svg viewBox="0 0 100 100" class="cert-art" aria-hidden="true">
+            <rect width="100" height="100" fill="#0B0B0B"/>
+            <ellipse cx="50" cy="34" rx="22" ry="9" fill="none" stroke="#00C896" stroke-width="2"/>
+            <path d="M28 34 v24 c0 5 10 9 22 9 s22 -4 22 -9 v-24" fill="none" stroke="#008A63" stroke-width="2"/>
+          </svg>
+          <span class="cert-name">SQL &amp; Relational Databases</span>
+        </button>
+        <button class="cert-card glass-card reveal-up" data-lightbox data-title="Data Structures &amp; Algorithms" data-issuer="GeeksforGeeks · 2023">
+          <svg viewBox="0 0 100 100" class="cert-art" aria-hidden="true">
+            <rect width="100" height="100" fill="#0B0B0B"/>
+            <circle cx="50" cy="28" r="6" fill="#00C896"/>
+            <circle cx="32" cy="54" r="6" fill="#008A63"/>
+            <circle cx="68" cy="54" r="6" fill="#008A63"/>
+            <circle cx="50" cy="80" r="6" fill="#00C896"/>
+            <line x1="50" y1="28" x2="32" y2="54" stroke="#00C896" stroke-width="1.5"/>
+            <line x1="50" y1="28" x2="68" y2="54" stroke="#00C896" stroke-width="1.5"/>
+            <line x1="32" y1="54" x2="50" y2="80" stroke="#00C896" stroke-width="1.5"/>
+            <line x1="68" y1="54" x2="50" y2="80" stroke="#00C896" stroke-width="1.5"/>
+          </svg>
+          <span class="cert-name">Data Structures &amp; Algorithms</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GITHUB ============ -->
+  <section class="section section-alt" id="github">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">GitHub</p>
+      <h2 class="section-title reveal-up">Open source &amp; activity</h2>
+
+      <div class="github-grid">
+        <div class="github-profile glass-card reveal-up">
+          <div class="github-avatar">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="#00C896"><path d="M12 .5C5.7.5.7 5.6.7 12c0 5.1 3.3 9.4 7.9 11 .6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.3 12c0-6.4-5.2-11.5-11.3-11.5Z"/></svg>
+          </div>
+          <h3 class="github-username">@harshii</h3>
+          <p class="github-bio">Building small, useful things — mostly cloud tooling and dev utilities.</p>
+          <a href="https://github.com/harshii" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Visit Profile</a>
+        </div>
+
+        <div class="github-stats">
+          <div class="stat-card glass-card reveal-up">
+            <span class="stat-num" data-count="38">0</span>
+            <span class="stat-label">Repositories</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <span class="stat-num" data-count="120">0</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <span class="stat-num" data-count="900" data-suffix="+">0</span>
+            <span class="stat-label">Contributions</span>
+          </div>
+          <div class="stat-card glass-card reveal-up">
+            <span class="stat-num" data-count="46">0</span>
+            <span class="stat-label">Stars Earned</span>
+          </div>
+        </div>
+
+        <div class="contrib-graph glass-card reveal-up" id="contribGraph" aria-label="Contribution activity graph placeholder"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEETCODE ============ -->
+  <section class="section" id="leetcode">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">LeetCode</p>
+      <h2 class="section-title reveal-up">Problem solving</h2>
+
+      <div class="leetcode-grid">
+        <div class="leet-ring-card glass-card reveal-up">
+          <svg class="leet-ring" viewBox="0 0 140 140">
+            <circle cx="70" cy="70" r="60" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10"/>
+            <circle class="leet-ring-fill" cx="70" cy="70" r="60" fill="none" stroke="#00C896" stroke-width="10" stroke-linecap="round" data-value="0.72"/>
+            <text x="70" y="65" text-anchor="middle" fill="#fff" font-family="Space Grotesk" font-size="22" font-weight="600">460</text>
+            <text x="70" y="84" text-anchor="middle" fill="#BFBFBF" font-family="Inter" font-size="10">Solved</text>
+          </svg>
+        </div>
+
+        <div class="leet-stats">
+          <div class="leet-diff-card glass-card reveal-up">
+            <span class="leet-diff-label easy">Easy</span>
+            <span class="stat-num" data-count="220">0</span>
+          </div>
+          <div class="leet-diff-card glass-card reveal-up">
+            <span class="leet-diff-label medium">Medium</span>
+            <span class="stat-num" data-count="190">0</span>
+          </div>
+          <div class="leet-diff-card glass-card reveal-up">
+            <span class="leet-diff-label hard">Hard</span>
+            <span class="stat-num" data-count="50">0</span>
+          </div>
+          <div class="leet-diff-card glass-card reveal-up">
+            <span class="leet-diff-label rating">Contest Rating</span>
+            <span class="stat-num" data-count="1742">0</span>
+          </div>
+          <div class="leet-diff-card glass-card reveal-up">
+            <span class="leet-diff-label streak">Streak</span>
+            <span class="stat-num" data-count="58" data-suffix=" days">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <p class="section-eyebrow reveal-up">Contact</p>
+      <h2 class="section-title reveal-up">Let's work together</h2>
+      <p class="section-sub reveal-up">Have a project, role, or idea in mind? My inbox is open.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form glass-card reveal-up" id="contactForm" novalidate>
+          <div class="field-group">
+            <input type="text" id="fname" name="name" class="field-input" placeholder=" " required autocomplete="name">
+            <label for="fname" class="field-label">Your Name</label>
+            <span class="field-error" data-error-for="fname">Please enter your name</span>
+          </div>
+          <div class="field-group">
+            <input type="email" id="femail" name="email" class="field-input" placeholder=" " required autocomplete="email">
+            <label for="femail" class="field-label">Your Email</label>
+            <span class="field-error" data-error-for="femail">Please enter a valid email</span>
+          </div>
+          <div class="field-group">
+            <input type="text" id="fsubject" name="subject" class="field-input" placeholder=" " required>
+            <label for="fsubject" class="field-label">Subject</label>
+            <span class="field-error" data-error-for="fsubject">Please enter a subject</span>
+          </div>
+          <div class="field-group">
+            <textarea id="fmessage" name="message" class="field-input field-textarea" placeholder=" " required rows="5"></textarea>
+            <label for="fmessage" class="field-label">Message</label>
+            <span class="field-error" data-error-for="fmessage">Please enter a message</span>
+          </div>
+          <button type="submit" class="btn btn-primary magnetic" id="submitBtn">
+            <span>Send Message</span>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info">
+          <a href="mailto:hello@harshii.dev" class="contact-info-item glass-card reveal-up">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C896" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <div><span class="contact-info-label">Email</span><span class="contact-info-value">hello@harshii.dev</span></div>
+          </a>
+          <a href="https://www.linkedin.com/in/harshii" target="_blank" rel="noopener" class="contact-info-item glass-card reveal-up">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C896" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="7.5" y1="10" x2="7.5" y2="17"/><line x1="7.5" y1="6.8" x2="7.5" y2="6.9"/><path d="M11 17v-4.5c0-1.4 1-2.5 2.5-2.5S16 11.1 16 12.5V17"/></svg>
+            <div><span class="contact-info-label">LinkedIn</span><span class="contact-info-value">/in/harshii</span></div>
+          </a>
+          <a href="https://github.com/harshii" target="_blank" rel="noopener" class="contact-info-item glass-card reveal-up">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C896" stroke-width="1.6"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+            <div><span class="contact-info-label">GitHub</span><span class="contact-info-value">/harshii</span></div>
+          </a>
+          <div class="contact-info-item glass-card reveal-up">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00C896" stroke-width="1.6"><path d="M12 21s7-6.5 7-11.5a7 7 0 1 0-14 0C5 14.5 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/></svg>
+            <div><span class="contact-info-label">Location</span><span class="contact-info-value">Bengaluru, India</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <p class="footer-copy">© <span id="year"></span> Harshii. All rights reserved.</p>
+    <p class="footer-credit">Designed &amp; built by Harshii</p>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+  </div>
+</footer>
+
+<!-- ============ CERT LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxTitle">
+  <div class="lightbox-backdrop" data-lightbox-close></div>
+  <div class="lightbox-panel glass-card">
+    <button class="lightbox-close" data-lightbox-close aria-label="Close">&times;</button>
+    <div class="lightbox-art" id="lightboxArt"></div>
+    <h3 class="lightbox-title" id="lightboxTitle"></h3>
+    <p class="lightbox-issuer" id="lightboxIssuer"></p>
+  </div>
+</div>
+
+</body>
+</html>
